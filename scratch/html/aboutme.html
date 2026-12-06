@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="../../assets/favicon.ico">
+    <title>About Me: Golf, Tanzania, and More</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body>
+    <!-- Vinnie Woods, Section 001, 12/05/2026 -->
+    <!-- From-scratch page for the final project: no Bootstrap, my own stylesheet -->
+
+    <!-- Navigation, including the way back to the professional pages -->
+    <div class="page-nav" id="top">
+        <a href="../../index.html">Professional Site</a> |
+        <a href="../index.html">Scratch Home</a> |
+        <a href="resume.html">Resume</a> |
+        <a href="#">About Me</a> |
+        <a href="golf-game.html">Play Slice Fighter</a>
+    </div>
+
+    <div class="page-header">
+        <h1>About Me</h1>
+        <p>Golf, Tanzania, real estate, and a slice I'm still fighting.</p>
+    </div>
+
+    <!-- Intro and photos -->
+    <div class="section">
+        <h4>Hi, I'm Vinnie</h4>
+        <p>I'm a pre-business student at BYU working toward a career in real estate investing and finance. I grew up in Orange County, California, and spent two years in Dar es Salaam, Tanzania, where I learned to speak Swahili fluently. When I'm not studying, I'm usually on a golf course fighting my slice or arguing that LeBron is the GOAT.</p>
+        <img src="../images/tanzania-walk.jpg" alt="Me walking down a red dirt road in Tanzania with a mountain in the distance" height="200">
+        <img src="../images/ladera-lint-open-golf.jpg" alt="Holding the 2026 Ladera Lint Open Champions sign on a golf green" height="200">
+
+        <!-- On-page links to the sections below -->
+        <p class="jump-links">Jump to: <a href="#video">Slice video</a> | <a href="#chart">Real estate chart</a> | <a href="#game">Golf game</a></p>
+    </div>
+
+    <!-- Lists: an unordered list inside an ordered list -->
+    <div class="section">
+        <ol>
+            <li>Things I'm working toward
+                <ul>
+                    <li>Graduate from BYU</li>
+                    <li>Start a career in real estate investing</li>
+                </ul>
+            </li>
+            <li>Hobbies and interests
+                <ul>
+                    <li>Golf</li>
+                    <li>NBA history</li>
+                    <li>Speaking Swahili</li>
+                </ul>
+            </li>
+        </ol>
+
+        <!-- Box model: each paragraph adds one more box class (border, then padding, then margin) -->
+        <p class="box1">For two years I lived in <span class="bold box1">Dar es Salaam</span>, Tanzania, where I served the community and learned to speak Swahili fluently.</p>
+        <p class="box1 box2">I'm a <span class="bold box1 box2">golfer</span> with a killer slice, and I'll defend LeBron's GOAT case to anyone who asks.</p>
+        <p class="box1 box2 box3">I'm an <span class="bold box1 box2">Eagle Scout</span> and a member of BYU's Real Estate Association and Finance Society.</p>
+    </div>
+
+    <!-- Embedded YouTube video -->
+    <div class="section" id="video">
+        <h4>The video I keep rewatching</h4>
+        <p>My slice is legendary, so here's what I'm working on: five fixes from Rick Shiels.</p>
+        <div class="media-frame video-frame">
+            <iframe src="https://www.youtube.com/embed/xG66WXfnCTg" title="5 Easy ways to STOP your Golf Slice (FOREVER) by Rick Shiels Golf" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- Live, interactive Tableau graph -->
+    <div class="section" id="chart">
+        <h4>Who's buying homes? Investors' share of the market</h4>
+        <p>Since I want to go into real estate investing, I like tracking how much of the housing market investors buy. Use the filters to switch metros and see how it's changed since 2000. (Interactive chart by Redfin on Tableau Public.)</p>
+        <div class="media-frame tableau-frame">
+            <iframe src="https://public.tableau.com/views/InvestorMarketShare/InvestorMarketSharebyMetro?:showVizHome=no&amp;:embed=true" title="Redfin: Investor Market Share by Metro (Tableau Public)"></iframe>
+        </div>
+    </div>
+
+    <!-- Link to the AI-built web app -->
+    <div class="section game-callout" id="game">
+        <h4>Think you can fix my slice?</h4>
+        <p>I built a three-hole golf game with AI where every full swing slices, just like mine. Aim left, swing smooth, and try to beat par.</p>
+        <p><a class="button-link" href="golf-game.html">Play Slice Fighter &rarr;</a></p>
+    </div>
+
+    <p class="back-to-top">Back to the <a href="#top">top</a></p>
+</body>
+</html>
