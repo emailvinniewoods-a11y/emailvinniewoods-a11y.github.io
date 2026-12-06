@@ -1,0 +1,151 @@
+/* Vinnie Woods, Section 001, 11/29/2026 */
+/* One stylesheet shared by all three pages (linked in each page's head) */
+
+/* Body styles cascade to every element on every page */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: #333333;
+    background-color: #eef2f7; /* light blue-gray on resume and about me; home page overrides it with an image */
+}
+
+/* All list items: slightly smaller and italic; font-weight normal keeps nested bullets from inheriting bold */
+li {
+    font-size: 14px;
+    font-style: italic;
+    font-weight: normal;
+}
+
+/* Links: BYU navy with no underline */
+a {
+    color: #002E5D;
+    text-decoration: none;
+}
+
+/* Underline a link only while the mouse is over it */
+a:hover {
+    text-decoration: underline;
+    /* font-weight: bold; */
+    /* font-size: 18px; */
+}
+
+/* Links the user has already clicked */
+a:visited {
+    color: #0062B8;
+}
+
+/* Custom classes start with a dot here, but not in the HTML class attribute */
+.resume-list-heading {
+    font-weight: bold;
+    font-style: normal;
+}
+
+.bold { font-weight: bold; }
+
+/* .underline { text-decoration: underline; } */
+
+.justify { text-align: justify; }
+
+/* Background image for the home page only; the path starts from this stylesheet's folder */
+.home-bg {
+    background-image: url('../images/home-background.png');
+    background-position: top right;
+    /* background-repeat: repeat; */
+}
+
+/* Box model demo on the about me page */
+.box1 {
+    border-width: 1px;
+    border-style: solid; /* border style defaults to none, so it must be set for the border to show */
+    border-color: gray;
+    /* border: 1px solid red; shorthand sets width, style, and color in one line */
+}
+
+.box2 {
+    padding: 5px; /* space between the border and the content */
+}
+
+.box3 {
+    margin: 20px 50px; /* space outside the border: 20px top and bottom, 50px left and right */
+}
+
+/* ---------- About Me (from-scratch page) layout ---------- */
+
+/* Each div below is a block of content; margin auto centers it on the page */
+.page-nav,
+.page-header,
+.section {
+    max-width: 860px;
+    margin: 16px auto;
+}
+
+.page-nav {
+    padding: 10px 0;
+    border-bottom: 1px solid #c5d0de;
+}
+
+.page-header h1 {
+    color: #002E5D;
+    margin-bottom: 4px;
+}
+
+.page-header p {
+    color: #5a6b80;
+    font-style: italic;
+    margin-top: 0;
+}
+
+/* White cards that sit on the light blue background */
+.section {
+    background-color: #ffffff;
+    border: 1px solid #d6dee8;
+    border-radius: 8px;
+    padding: 6px 24px 18px;
+}
+
+.section h4 {
+    color: #002E5D;
+    font-size: 18px;
+}
+
+.jump-links { font-size: 14px; }
+
+/* Keeps embedded video and chart full width with a fixed shape */
+.media-frame {
+    position: relative;
+}
+
+.media-frame iframe {
+    position: absolute; /* fills the frame div exactly */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.video-frame { padding-top: 56.25%; } /* 9 / 16 = 56.25%, so the video keeps a 16:9 shape at any width */
+
+.tableau-frame { height: 620px; }
+
+.game-callout {
+    background-color: #0f2a1d;
+    color: #f4f1e6;
+}
+
+.game-callout h4 { color: #f2c94c; }
+
+.button-link,
+.button-link:visited {
+    display: inline-block;
+    background-color: #f2c94c;
+    color: #0f2a1d;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+
+.back-to-top {
+    max-width: 860px;
+    margin: 16px auto 40px;
+}

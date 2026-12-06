@@ -1,0 +1,71 @@
+/* Vinnie Woods, Section 001, 11/29/2026 */
+/* Page layout: header, left menu, main body, right menu, footer */
+
+body {
+    background-color: #ffffff; /* was gray while testing the layout */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Shared by all five layout divs */
+.common {
+    /* background-color: #cccccc; */ /* light gray used to see each section while building */
+    border: 2px solid white;
+    position: absolute; /* each div ignores the others, so every side is placed by hand */
+}
+
+/* 5px from the top, left, and right; 100px tall (so no bottom) */
+.header {
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    height: 100px;
+    z-index: 2; /* higher than the left menu, so the photo overlaps it instead of hiding behind it */
+    border-bottom: 1px solid #555555;
+}
+
+/* Links float to the right side of the header; everything else wraps around them */
+.subheader {
+    float: right;
+}
+
+/* top = 5 + 2 (border) + 100 (header) + 2 (border) + 5 (gap) = 114px */
+.left-menu {
+    top: 114px;
+    left: 5px;
+    width: 100px;
+    bottom: 39px; /* leaves room for the footer */
+    z-index: 1;
+    padding-top: 50px; /* pushes the on-page links below the photo */
+    border-right: 1px solid #555555;
+}
+
+/* Anchored on all four sides so it resizes with the window */
+.main-body {
+    top: 114px;
+    left: 114px;
+    right: 114px;
+    bottom: 39px;
+    padding-right: 5px;
+}
+
+.right-menu {
+    top: 114px;
+    right: 5px;
+    width: 100px;
+    bottom: 39px;
+    padding-left: 5px;
+    border-left: 1px solid #555555;
+}
+
+/* 5px from the bottom; height 10px + 15px top padding = 25px */
+.footer {
+    bottom: 5px;
+    left: 5px;
+    right: 5px;
+    height: 10px;
+    position: fixed; /* overrides absolute from .common: always stays at the bottom of the window */
+    font-size: 8px;
+    color: #999999;
+    text-align: center;
+    padding-top: 15px;
+}
