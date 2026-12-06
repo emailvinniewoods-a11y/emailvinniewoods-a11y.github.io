@@ -1,0 +1,64 @@
+/* Vinnie Woods, Section 001, 12/05/2026 */
+/* My overrides for the Clean Blog theme. This file is linked after styles.css,
+   so when both define the same style, these win. */
+
+/* BYU navy for links instead of the theme's default blue */
+a {
+    color: #002E5D;
+}
+
+a:hover,
+a:focus {
+    color: #0062B8;
+}
+
+/* Section titles on the home page turn navy on hover */
+.post-preview > a:hover .post-title,
+.post-preview > a:focus .post-title {
+    color: #0062B8;
+}
+
+/* Intro paragraph on the home page */
+.lead-intro {
+    font-size: 1.2rem;
+    margin-top: 0;
+    margin-bottom: 2rem;
+}
+
+/* Darker overlay on the header photos so the white text stays readable */
+header.masthead:before {
+    opacity: 0.55;
+}
+
+/* Section headings on the resume pages */
+.section-heading {
+    color: #002E5D;
+    margin-top: 2rem;
+}
+
+/* Job titles and meta lines on the Experience page */
+.job {
+    margin-bottom: 1.5rem;
+}
+
+.job .section-heading,
+.job .job-title {
+    margin-bottom: 0.25rem;
+}
+
+.job .job-title {
+    color: #002E5D;
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin-top: 1rem;
+}
+
+.job .post-meta {
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+/* Tighter, easier-to-scan bullet lists */
+main li {
+    margin-bottom: 0.4rem;
+}
