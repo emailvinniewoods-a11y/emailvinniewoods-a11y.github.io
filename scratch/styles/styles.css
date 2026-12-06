@@ -126,7 +126,10 @@ a:visited {
 
 .video-frame { padding-top: 56.25%; } /* 9 / 16 = 56.25%, so the video keeps a 16:9 shape at any width */
 
-.tableau-frame { height: 620px; }
+.tableau-frame { height: 700px; }
+
+/* The Tableau dashboard is wider than the other sections, so its section gets more room */
+.wide-section { max-width: 1120px; }
 
 .game-callout {
     background-color: #0f2a1d;
